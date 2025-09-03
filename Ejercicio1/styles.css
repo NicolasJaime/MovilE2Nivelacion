@@ -1,0 +1,17 @@
+body {
+    background-color: #f0f8ff;
+    color: #333;
+    padding: 30px;
+    text-align: center;
+  }
+  
+  #saludo-personalizado {
+    margin-top: 20px;
+    font-size: 1.4rem;
+    color: #2c3e50;
+    font-weight: 600;
+    background-color: #d9f0ff;
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+  }

@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #444;
+    margin: 30px;
+    text-align: center;
+  }
+  button {
+    padding: 10px 20px;
+    background: #5dade2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #3498db;
+  }
+  ul#lista-tareas-urgentes {
+    list-style-type: none;
+    padding: 0;
+    max-width: 350px;
+    margin: 20px auto 0 auto;
+    text-align: left;
+  }
+  ul#lista-tareas-urgentes li {
+    background: #e8f0fe;
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    border-left: 5px solid #2980b9;
+    font-weight: 500;
+  }

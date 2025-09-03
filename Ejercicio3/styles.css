@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fefefe;
+    color: #333;
+    padding: 30px;
+    text-align: center;
+  } 
+  button {
+    padding: 12px 25px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+  }
+  #btn-rojo {
+    background-color: #e74c3c; /* rojo intenso */
+  }
+  #btn-rojo:hover {
+    opacity: 0.8;
+  }
+  #btn-verde {
+    background-color: #27ae60; /* verde */
+  }
+  #btn-verde:hover {
+    opacity: 0.8;
+  }
+  #btn-azul {
+    background-color: #2980b9; /* azul */
+  }
+  #btn-azul:hover {
+    opacity: 0.8;
+  }

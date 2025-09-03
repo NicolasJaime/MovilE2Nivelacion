@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    color: #444;
+    padding: 30px;
+    text-align: center;
+  }
+  
+  button#agregar-tarea {
+    background-color: #ff7f50; /* coral suave */
+    border: none;
+    color: white;
+    padding: 10px 22px;
+    font-size: 1rem;
+    border-radius: 5px;
+  }
+  button#agregar-tarea:hover {
+    background-color: #e76b4a;
+  }
+  ul#lista-tareas {
+    max-width: 350px;
+    margin: 20px auto 0 auto;
+    padding: 0;
+    text-align: left;
+  }
+  ul#lista-tareas li {
+    background-color: #ffe6dc;
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-weight: 500;
+  }

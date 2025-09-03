@@ -1,0 +1,24 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fefefe;
+    color: #333;
+    padding: 30px;
+    text-align: center;
+  }
+  button#realizar-suma {
+    background-color: #4CAF50; /* verde */
+    color: white;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 5px;
+  } 
+  button#realizar-suma:hover {
+    background-color: #388E3C;
+  }
+  #resultado-suma {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #222;
+  }
